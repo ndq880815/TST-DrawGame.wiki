@@ -10,4 +10,4 @@
 
 **No Prize Example:** {"result":"false","jsonResponse":"0"}  
 
-**Explaination:** _result_ means whether got prize or not; _jsonResponse_ wraps the fields as "_prize level|draw datetime_", fields are separated by vertical line， |. 
+**Explaination:** _result_ means whether got prize or not; _jsonResponse_ wraps the fields as "_prize level|draw datetime_", fields are separated by vertical line |. 
